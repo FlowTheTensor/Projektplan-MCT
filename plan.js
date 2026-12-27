@@ -259,8 +259,6 @@ const PROJEKT = {
     { id: "m3", tp: "tp1", name: "Probeauftrag abgenommen", datum: "2026-12-11", braucht: ["ap11", "ap12", "ap13", "ap14"], nach: ["ap14"],
       text: "Mit der dritten Lieferung ist der Probeauftrag abgeschlossen. Ab jetzt seid ihr ein festes Partnerbüro der Stadtwerke.",
       kriterien: ["Alle Signale an einem Port, Phasenwechsel in Assembler (DDRx, PORTx)", "Zwischenzustände bei digitalWrite() gemessen, bei Registerzugriff keine", "Dauer des Wechsels in Assembler vorausgesagt und gemessen", "Prellen des Tasters gezeigt, Empfehlung begründet"] },
-    { id: "msa1", tp: "tp1", name: "Schulaufgabe 1", datum: "2026-12-18", termin: "Dezember", art: "nachweis", nach: ["m3"],
-      text: "In der ersten Schulaufgabe zeigst du, dass du das Wissen hinter der Ampel beherrschst: Aufbau des Controllers, Wiring, Taster mit Polling und Interrupt, Register und Assembler. Die Schulaufgabe ist im Dezember, den genauen Termin sagt dir deine Lehrkraft. Im Diagramm steht sie deshalb nur grob vor den Weihnachtsferien." },
     { id: "m31", tp: "tp3", name: "Angebot abgegeben", datum: "2026-11-06", braucht: ["ap31"], nach: ["ap31"],
       text: "Dein Projektsteckbrief liegt beim Kunden. Er entscheidet, ob er den Auftrag freigibt." },
     { id: "m32", tp: "tp3", name: "Lastenheft freigegeben", datum: "2026-12-18", braucht: ["ap32"], nach: ["ap32"],
@@ -281,7 +279,7 @@ const PROJEKT = {
 
   // Reihenfolge der Zeilen im Gantt-Diagramm und im Projektstrukturplan
   zeilen: {
-    tp1: ["ap11", "ap12", "m1", "ap13", "m2", "ap14", "m3", "msa1"],
+    tp1: ["ap11", "ap12", "m1", "ap13", "m2", "ap14", "m3"],
     tp2: ["ap21", "ap22", "ap23"],
     tp3: ["ap31", "m31", "ap32", "m32", "ap33", "m33", "mexk", "ap34", "ap35", "ap36", "m34", "ap37", "m35"]
   },

@@ -75,7 +75,7 @@ function X(iso) {
 function xTag(t) {
   return LABEL + (t - T0) * PX;
 }
-// Meilensteine mit "termin" haben keinen festen Tag (z. B. Schulaufgabe): nur den Text zeigen
+// Meilensteine mit "termin" haben keinen festen Tag (z. B. Design-Review): nur den Text zeigen
 function termin(el, mitJahr) {
   return el.termin ? el.termin : datum(el.datum, mitJahr);
 }
